@@ -1,0 +1,32 @@
+{
+  "name": "solana-vault-deposit",
+  "version": "1.0.0",
+  "description": "Solana escrow/vault program interaction script",
+  "main": "dist/deposit.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/deposit.js",
+    "setup": "npm run build && node dist/setup.js",
+    "deposit": "npm run build && node dist/deposit.js",
+    "dev:setup": "ts-node src/setup.ts",
+    "dev:deposit": "ts-node src/deposit.ts"
+  },
+  "keywords": [
+    "solana",
+    "escrow",
+    "vault",
+    "spl-token",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.3.11"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
